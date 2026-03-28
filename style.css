@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.tracker{
+    margin:50px auto;
+    background-color: darkslateblue;
+    width: 500px;
+    border-radius: 10px; 
+}
+.placeholder{
+    padding-left: 20px;
+    display: flex; 
+    padding-top: 10px ;
+}
+.Head-text{
+    color: white;
+    text-align: center;
+    padding-top: 20px;
+}
+.h3{
+    padding-left: 20px;
+    font-style: italic;
+    color: white;
+    padding-top:5px ;
+}
+#expenseName {
+    width: 450px;
+    height: 30px;
+}
+#expenseAmount {
+   width: 450px;
+    height: 30px; 
+}
+#addExpenseBtn {
+    width: 450px;
+    height: 30px; 
+    background-color: black;
+    color: white; 
+}
